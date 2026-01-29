@@ -1,0 +1,16 @@
+[project]
+name = "mcp-cab-mock"
+version = "0.1.0"
+description = "MCP-based cab booking system with Azure OpenAI integration"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastmcp>=2.14.4",
+    "mcp>=1.0.0",
+    "fastapi>=0.110.0",
+    "uvicorn[standard]>=0.27.0",
+    "openai>=1.12.0",
+    "pymongo>=4.6.0",
+    "python-dotenv>=1.0.1",
+    "pydantic>=2.6.0",
+]
